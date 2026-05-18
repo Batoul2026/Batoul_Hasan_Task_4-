@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+:root{
+    --font-family: "Inter", sans-serif;
+    --white-spacing:188px;
+    --myprimarycolor:#8EADD5;
+}
+*{
+font-family: "Inter", sans-serif; 
+
+}
+.px-188{
+    padding-left: var(--white-spacing) !important;
+    padding-right: var(--white-spacing) !important;
+}
+.btn-color{
+    background-color: var(--myprimarycolor);
+}
+.p-top{
+    padding-top: 171px;
+}
+.pp-top{
+    margin-top: 157px !important;
+}
+.p-136{
+    padding-top: 136px !important;
+}
+.font-size{
+    font-size: 48px;
+}
+.width{
+    padding-left: 180px !important;
+}
+.widthp{
+    width: 392px !important;
+}
+.widthphoto{
+    width: 129px;
+}
+.carousel-indicators {
+    top: 400px !important;
+}
+.fontsize18{
+    font-size: 18px !important;
+}
+.footcolor{
+    background-color: #F6F6F6;
+}
+.carousel-indicators button {
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    background-color: #4A8BDF !important;
+}
+.widthcard{
+    max-width: 345px !important;
+    height: 334px !important;
+}
+.width183{
+    padding-left: 183px !important;
+    
+}
+.colorp{
+    color: #667085;
+    
+}
+.colorfootul{
+    color:#272D38
+}
+.marginbottom{
+    margin-bottom: 27px !important;
+}
+.carousel-indicators button{
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50% !important;
+    background-color: transparent !important;
+    border: 2px solid #4A90E2 !important;
+    opacity: 1 !important;
+    box-sizing: border-box;
+}
+.carousel-indicators button.active{
+    width: 10px !important;
+    height: 10px !important;
+    background-color: #4A90E2 !important;
+    border: 2px solid #4A90E2 !important;
+    /* transform: scale(1.1); */
+}
+@media screen and ( max-width:992px){
+header{
+    .px-188{
+    padding-left: 24px !important;
+    padding-right:24px !important;
+}
+.container-fluid{
+    .navbar-brand{ text-transform: capitalize !important;
+    }
+}
+.hero{
+    display: flex;
+    flex-direction: column !important;
+    text-align: center !important;
+    img{
+        width: 358px;
+        padding-top: 48px;
+    }
+    .container{
+        button{
+            margin-top: 24px;
+        }
+
+h1{
+        font-size: 40px !important;
+    }
+    }
+}
+    }
+    .section1{
+   
+    padding-right:24px !important;
+    .img{
+ margin-left: 24px !important;
+ width: 100%;
+ img{
+    width: 70px;
+ }
+    }
+        .part1{
+            display: flex;
+            flex-direction: column-reverse !important;
+            justify-content: center;
+            .text{
+                width: 420px !important;
+                text-align: center !important;
+                padding-left: 24px !important;
+    padding-right:24px !important;
+    h2{font-size: 32px !important;
+    }
+                p{
+                    margin: 32px 0px;
+                }
+            }
+        }
+        .part2{
+            
+            display: flex;
+            flex-direction: column !important;
+            justify-content: center;
+            .text{
+                width: 420px !important;
+                text-align: center !important;
+                padding-left: 24px !important;
+                padding-right:24px !important;
+                h2{
+                font-size: 32px !important;
+                }
+                p{
+                    margin: 32px 0px;
+                }
+            }
+        }
+
+    }
+    .section3{
+        .px-188{
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+    .widthcard{
+        width: 100% !important;
+        max-width: 320px;
+        margin: auto;
+    }
+    p{
+        font-size: 12px;
+    }
+    h2{
+        font-size: 32px;
+        max-width:  350px;
+        margin: 0px auto;
+    }
+    }
+    .section4{
+        margin-left: 24px !important;
+        width: 379px!important;
+        .left{
+            text-align: center !important;
+            
+            h2{
+                width: 250px;
+                margin: 0px auto;
+                font-size: 32px !important;
+                padding-top: 56px;
+                padding-bottom: 32px;
+                
+            }
+            button{
+                margin-bottom: 48px;
+            }
+        }
+    }
+    
+    footer{
+        height: 1100px !important;
+        .foot{
+            flex-direction: column !important;
+            justify-content: center !important;
+            align-items: center;
+            padding-left: 0px !important;
+            gap: 72px;
+            text-align: center !important;
+        }
+    }
+}
+
